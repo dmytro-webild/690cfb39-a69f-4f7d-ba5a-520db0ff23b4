@@ -19,7 +19,7 @@ export default function HomePage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmallSizeLargeTitles"
-      background="noiseDiagonalGradient"
+      background="circleGradient"
       cardStyle="gradient-mesh"
       primaryButtonStyle="radial-glow"
       secondaryButtonStyle="layered"
@@ -35,9 +35,7 @@ export default function HomePage() {
             { name: "ביקורות", id: "/testimonials" },
           ]}
           button={{
-            text: "הזמן עכשיו",
-            href: "#contact",
-          }}
+            text: "הזמן עכשיו",            href: "#contact"}}
           animateOnLoad={true}
         />
       </div>
@@ -50,35 +48,24 @@ export default function HomePage() {
           tagIcon={Star}
           tagAnimation="slide-up"
           background={{
-            variant: "noiseDiagonalGradient",
-          }}
+            variant: "glowing-orb"}}
           kpis={[
             {
-              value: "4.9",
-              label: "דירוג מהלקוחות",
-            },
+              value: "4.9",              label: "דירוג מהלקוחות"},
             {
-              value: "624",
-              label: "ביקורות חיוביות",
-            },
+              value: "624",              label: "ביקורות חיוביות"},
             {
-              value: "מ-₪50",
-              label: "טווח מחירים",
-            },
+              value: "מ-₪50",              label: "טווח מחירים"},
           ]}
           enableKpiAnimation={true}
           buttons={[
             {
-              text: "צפה בתפריט",
-              href: "/menu",
-            },
+              text: "צפה בתפריט",              href: "/menu"},
             {
-              text: "הזמן אונליין",
-              href: "#contact",
-            },
+              text: "הזמן אונליין",              href: "#contact"},
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/nightlife-people-having-fun-bars-clubs_23-2149088580.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/nightlife-people-having-fun-bars-clubs_23-2149088580.jpg"
           imageAlt="אווירת בר רינגלבלום 13"
           mediaAnimation="blur-reveal"
           imagePosition="right"
@@ -93,18 +80,15 @@ export default function HomePage() {
           description="רינגלבלום 13 הוא בר ומסעדה בבאר שבע המציע אוכל רחוב איכותי, מנות טבעוניות, שירות מצוין, ומוזיקה עם אווירה צעירה ודינמית. המקום ידוע כאחד המקומות האהובים בעיר עם מאות ביקורות חיוביות ודירוג גבוה מאוד."
           metrics={[
             {
-              value: "2020",
-              title: "שנת הפתיחה",
-            },
+              value: "2020",              title: "שנת הפתיחה"},
             {
-              value: "24/7",
-              title: "שירות מעולה",
-            },
+              value: "24/7",              title: "שירות מעולה"},
           ]}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/row-decorative-light-bulbs-hanging-cafe_181624-58119.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/row-decorative-light-bulbs-hanging-cafe_181624-58119.jpg"
           imageAlt="פנים הבר מודרני"
           mediaAnimation="blur-reveal"
+          metricsAnimation="slide-up"
         />
       </div>
 
@@ -119,53 +103,17 @@ export default function HomePage() {
           useInvertedBackground={false}
           products={[
             {
-              id: "1",
-              name: "המבורגר עסיסי",
-              price: "₪45",
-              variant: "בחירת בשר אנגוס וטחינה",
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg?_wi=1",
-              imageAlt: "המבורגר עסיסי",
-            },
+              id: "1",              name: "המבורגר עסיסי",              price: "₪45",              variant: "בחירת בשר אנגוס וטחינה",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg",              imageAlt: "המבורגר עסיסי"},
             {
-              id: "2",
-              name: "עראיס מיוחל",
-              price: "₪38",
-              variant: "בשר טחון עם תבלינים מרוקאים",
-              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg?_wi=1",
-              imageAlt: "עראיס מיוחל",
-            },
+              id: "2",              name: "עראיס מיוחל",              price: "₪38",              variant: "בשר טחון עם תבלינים מרוקאים",              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg",              imageAlt: "עראיס מיוחל"},
             {
-              id: "3",
-              name: "קרפצ'יו בשר",
-              price: "₪52",
-              variant: "בשר טרי עם שמן זית וביצים",
-              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg?_wi=1",
-              imageAlt: "קרפצ'יו בשר",
-            },
+              id: "3",              name: "קרפצ'יו בשר",              price: "₪52",              variant: "בשר טרי עם שמן זית וביצים",              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg",              imageAlt: "קרפצ'יו בשר"},
             {
-              id: "4",
-              name: "עוף קריספי",
-              price: "₪42",
-              variant: "כנפיים ודדים מטוגנים בזהב",
-              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg?_wi=1",
-              imageAlt: "עוף קריספי",
-            },
+              id: "4",              name: "עוף קריספי",              price: "₪42",              variant: "כנפיים ודדים מטוגנים בזהב",              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg",              imageAlt: "עוף קריספי"},
             {
-              id: "5",
-              name: "שווארמה טבעונית",
-              price: "₪28",
-              variant: "ירקות עם תבלינים לבנוניים",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg?_wi=1",
-              imageAlt: "שווארמה טבעונית",
-            },
+              id: "5",              name: "שווארמה טבעונית",              price: "₪28",              variant: "ירקות עם תבלינים לבנוניים",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg",              imageAlt: "שווארמה טבעונית"},
             {
-              id: "6",
-              name: "חמוצי הבית",
-              price: "₪18",
-              variant: "תערובת ירקות ותבלינים",
-              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg?_wi=1",
-              imageAlt: "חמוצי הבית",
-            },
+              id: "6",              name: "חמוצי הבית",              price: "₪18",              variant: "תערובת ירקות ותבלינים",              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg",              imageAlt: "חמוצי הבית"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -177,41 +125,17 @@ export default function HomePage() {
         <TestimonialCardTwelve
           testimonials={[
             {
-              id: "1",
-              name: "דור מוביל",
-              imageSrc: "http://img.b2bpic.net/free-photo/people-spending-time-together-experiencing-time-expansion_23-2151338335.jpg?_wi=1",
-              imageAlt: "דור מוביל",
-            },
+              id: "1",              name: "דור מוביל",              imageSrc: "http://img.b2bpic.net/free-photo/people-spending-time-together-experiencing-time-expansion_23-2151338335.jpg",              imageAlt: "דור מוביל"},
             {
-              id: "2",
-              name: "תומר כהן",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-boy-front-white-curtain_23-2148184877.jpg?_wi=1",
-              imageAlt: "תומר כהן",
-            },
+              id: "2",              name: "תומר כהן",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-boy-front-white-curtain_23-2148184877.jpg",              imageAlt: "תומר כהן"},
             {
-              id: "3",
-              name: "יעל לוי",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-slim-sensual-girl-gray-dress-leaning-ag_613910-8706.jpg?_wi=1",
-              imageAlt: "יעל לוי",
-            },
+              id: "3",              name: "יעל לוי",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-slim-sensual-girl-gray-dress-leaning-ag_613910-8706.jpg",              imageAlt: "יעל לוי"},
             {
-              id: "4",
-              name: "אביב ישראלי",
-              imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-pack-expressive-businessman-character-with-blue-suit_23-2147610688.jpg?_wi=1",
-              imageAlt: "אביב ישראלי",
-            },
+              id: "4",              name: "אביב ישראלי",              imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-pack-expressive-businessman-character-with-blue-suit_23-2147610688.jpg",              imageAlt: "אביב ישראלי"},
             {
-              id: "5",
-              name: "ניצה גבריאלי",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-holding-chocolate-heart_1163-89.jpg?_wi=1",
-              imageAlt: "ניצה גבריאלי",
-            },
+              id: "5",              name: "ניצה גבריאלי",              imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-holding-chocolate-heart_1163-89.jpg",              imageAlt: "ניצה גבריאלי"},
             {
-              id: "6",
-              name: "רון טל",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-handsome-young-man-sitting-armchair-against-grey-wall_23-2148130370.jpg?_wi=1",
-              imageAlt: "רון טל",
-            },
+              id: "6",              name: "רון טל",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-handsome-young-man-sitting-armchair-against-grey-wall_23-2148130370.jpg",              imageAlt: "רון טל"},
           ]}
           cardTitle="יותר מ-600 לקוחות מרוצים נותנים לנו 4.9 כוכבים"
           cardTag="אתה בטוח אהבת את זה"
@@ -227,32 +151,21 @@ export default function HomePage() {
           description="הזמן שולחן, שלח הודעה, או תקח קשר לתיאום פרטים. אנחנו פתוחים בימי שבת מ-20:00 ואילך."
           inputs={[
             {
-              name: "name",
-              type: "text",
-              placeholder: "שמך",
-              required: true,
+              name: "name",              type: "text",              placeholder: "שמך",              required: true,
             },
             {
-              name: "phone",
-              type: "tel",
-              placeholder: "מספר הטלפון שלך",
-              required: true,
+              name: "phone",              type: "tel",              placeholder: "מספר הטלפון שלך",              required: true,
             },
             {
-              name: "email",
-              type: "email",
-              placeholder: "דוא\"ל",
-              required: true,
+              name: "email",              type: "email",              placeholder: "דוא\"ל",              required: true,
             },
           ]}
           textarea={{
-            name: "message",
-            placeholder: "כתוב הודעה או בקשה מיוחדת...",
-            rows: 5,
+            name: "message",            placeholder: "כתוב הודעה או בקשה מיוחדת...",            rows: 5,
             required: true,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489814.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489814.jpg"
           imageAlt="אווירה בבר"
           mediaAnimation="blur-reveal"
           mediaPosition="right"
@@ -262,64 +175,41 @@ export default function HomePage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg"
           imageAlt="חזית רינגלבלום 13"
           logoText="רינגלבלום 13"
           copyrightText="© 2025 רינגלבלום 13 בר | כל הזכויות שמורות"
           columns={[
             {
-              title: "קישורים",
-              items: [
+              title: "קישורים",              items: [
                 {
-                  label: "בית",
-                  href: "/",
-                },
+                  label: "בית",                  href: "/"},
                 {
-                  label: "תפריט",
-                  href: "/menu",
-                },
+                  label: "תפריט",                  href: "/menu"},
                 {
-                  label: "על אודות",
-                  href: "/about",
-                },
+                  label: "על אודות",                  href: "/about"},
                 {
-                  label: "גלריה",
-                  href: "/gallery",
-                },
+                  label: "גלריה",                  href: "/gallery"},
               ],
             },
             {
-              title: "יצירת קשר",
-              items: [
+              title: "יצירת קשר",              items: [
                 {
-                  label: "רינגלבלום 13, באר שבע",
-                  href: "https://maps.google.com/maps/place/Ringelblum+13,+Beersheba",
-                },
+                  label: "רינגלבלום 13, באר שבע",                  href: "https://maps.google.com/maps/place/Ringelblum+13,+Beersheba"},
                 {
-                  label: "052-279-6201",
-                  href: "tel:+972522796201",
-                },
+                  label: "052-279-6201",                  href: "tel:+972522796201"},
                 {
-                  label: "שבת - ראשון 20:00-04:00",
-                  href: "#",
-                },
+                  label: "שבת - ראשון 20:00-04:00",                  href: "#"},
               ],
             },
             {
-              title: "עקבו אחרינו",
-              items: [
+              title: "עקבו אחרינו",              items: [
                 {
-                  label: "אינסטגרם",
-                  href: "https://instagram.com",
-                },
+                  label: "אינסטגרם",                  href: "https://instagram.com"},
                 {
-                  label: "פייסבוק",
-                  href: "https://facebook.com",
-                },
+                  label: "פייסבוק",                  href: "https://facebook.com"},
                 {
-                  label: "טיקטוק",
-                  href: "https://tiktok.com",
-                },
+                  label: "טיקטוק",                  href: "https://tiktok.com"},
               ],
             },
           ]}
