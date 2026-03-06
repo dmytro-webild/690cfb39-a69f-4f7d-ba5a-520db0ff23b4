@@ -51,7 +51,7 @@ export default function MenuPage() {
               name: "המבורגר עסיסי",
               price: "₪45",
               variant: "בחירת בשר אנגוס וטחינה",
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg?_wi=2",
               imageAlt: "המבורגר עסיסי",
             },
             {
@@ -59,7 +59,7 @@ export default function MenuPage() {
               name: "עראיס מיוחל",
               price: "₪38",
               variant: "בשר טחון עם תבלינים מרוקאיים",
-              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg?_wi=2",
               imageAlt: "עראיס מיוחל",
             },
             {
@@ -67,7 +67,7 @@ export default function MenuPage() {
               name: "קרפצ'יו בשר",
               price: "₪52",
               variant: "בשר טרי עם שמן זית וביצים",
-              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg?_wi=2",
               imageAlt: "קרפצ'יו בשר",
             },
             {
@@ -75,7 +75,7 @@ export default function MenuPage() {
               name: "עוף קריספי",
               price: "₪42",
               variant: "כנפיים ודדים מטוגנים בזהב",
-              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg?_wi=2",
               imageAlt: "עוף קריספי",
             },
             {
@@ -83,7 +83,7 @@ export default function MenuPage() {
               name: "שווארמה טבעונית",
               price: "₪28",
               variant: "ירקות עם תבלינים לבנוניים",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg?_wi=2",
               imageAlt: "שווארמה טבעונית",
             },
             {
@@ -91,7 +91,7 @@ export default function MenuPage() {
               name: "חמוצי הבית",
               price: "₪18",
               variant: "תערובת ירקות ותבלינים",
-              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg?_wi=2",
               imageAlt: "חמוצי הבית",
             },
           ]}
@@ -103,7 +103,7 @@ export default function MenuPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg?_wi=2"
           imageAlt="חזית רינגלבלום 13"
           logoText="רינגלבלום 13"
           copyrightText="© 2025 רינגלבלום 13 בר | כל הזכויות שמורות"
