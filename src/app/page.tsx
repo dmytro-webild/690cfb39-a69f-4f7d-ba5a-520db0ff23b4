@@ -78,7 +78,7 @@ export default function HomePage() {
             },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/nightlife-people-having-fun-bars-clubs_23-2149088580.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/nightlife-people-having-fun-bars-clubs_23-2149088580.jpg?_wi=1"
           imageAlt="אווירת בר רינגלבלום 13"
           mediaAnimation="blur-reveal"
           imagePosition="right"
@@ -102,7 +102,7 @@ export default function HomePage() {
             },
           ]}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/row-decorative-light-bulbs-hanging-cafe_181624-58119.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/row-decorative-light-bulbs-hanging-cafe_181624-58119.jpg?_wi=1"
           imageAlt="פנים הבר מודרני"
           mediaAnimation="blur-reveal"
         />
@@ -123,7 +123,7 @@ export default function HomePage() {
               name: "המבורגר עסיסי",
               price: "₪45",
               variant: "בחירת בשר אנגוס וטחינה",
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg?_wi=1",
               imageAlt: "המבורגר עסיסי",
             },
             {
@@ -131,7 +131,7 @@ export default function HomePage() {
               name: "עראיס מיוחל",
               price: "₪38",
               variant: "בשר טחון עם תבלינים מרוקאים",
-              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg?_wi=1",
               imageAlt: "עראיס מיוחל",
             },
             {
@@ -139,7 +139,7 @@ export default function HomePage() {
               name: "קרפצ'יו בשר",
               price: "₪52",
               variant: "בשר טרי עם שמן זית וביצים",
-              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg?_wi=1",
               imageAlt: "קרפצ'יו בשר",
             },
             {
@@ -147,7 +147,7 @@ export default function HomePage() {
               name: "עוף קריספי",
               price: "₪42",
               variant: "כנפיים ודדים מטוגנים בזהב",
-              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg?_wi=1",
               imageAlt: "עוף קריספי",
             },
             {
@@ -155,7 +155,7 @@ export default function HomePage() {
               name: "שווארמה טבעונית",
               price: "₪28",
               variant: "ירקות עם תבלינים לבנוניים",
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg?_wi=1",
               imageAlt: "שווארמה טבעונית",
             },
             {
@@ -163,7 +163,7 @@ export default function HomePage() {
               name: "חמוצי הבית",
               price: "₪18",
               variant: "תערובת ירקות ותבלינים",
-              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg?_wi=1",
               imageAlt: "חמוצי הבית",
             },
           ]}
@@ -179,37 +179,37 @@ export default function HomePage() {
             {
               id: "1",
               name: "דור מוביל",
-              imageSrc: "http://img.b2bpic.net/free-photo/people-spending-time-together-experiencing-time-expansion_23-2151338335.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/people-spending-time-together-experiencing-time-expansion_23-2151338335.jpg?_wi=1",
               imageAlt: "דור מוביל",
             },
             {
               id: "2",
               name: "תומר כהן",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-boy-front-white-curtain_23-2148184877.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-fashionable-boy-front-white-curtain_23-2148184877.jpg?_wi=1",
               imageAlt: "תומר כהן",
             },
             {
               id: "3",
               name: "יעל לוי",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-slim-sensual-girl-gray-dress-leaning-ag_613910-8706.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-slim-sensual-girl-gray-dress-leaning-ag_613910-8706.jpg?_wi=1",
               imageAlt: "יעל לוי",
             },
             {
               id: "4",
               name: "אביב ישראלי",
-              imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-pack-expressive-businessman-character-with-blue-suit_23-2147610688.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-pack-expressive-businessman-character-with-blue-suit_23-2147610688.jpg?_wi=1",
               imageAlt: "אביב ישראלי",
             },
             {
               id: "5",
               name: "ניצה גבריאלי",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-holding-chocolate-heart_1163-89.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-woman-holding-chocolate-heart_1163-89.jpg?_wi=1",
               imageAlt: "ניצה גבריאלי",
             },
             {
               id: "6",
               name: "רון טל",
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-handsome-young-man-sitting-armchair-against-grey-wall_23-2148130370.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-handsome-young-man-sitting-armchair-against-grey-wall_23-2148130370.jpg?_wi=1",
               imageAlt: "רון טל",
             },
           ]}
@@ -252,7 +252,7 @@ export default function HomePage() {
             required: true,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489814.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489814.jpg?_wi=1"
           imageAlt="אווירה בבר"
           mediaAnimation="blur-reveal"
           mediaPosition="right"
@@ -262,7 +262,7 @@ export default function HomePage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg?_wi=1"
           imageAlt="חזית רינגלבלום 13"
           logoText="רינגלבלום 13"
           copyrightText="© 2025 רינגלבלום 13 בר | כל הזכויות שמורות"
