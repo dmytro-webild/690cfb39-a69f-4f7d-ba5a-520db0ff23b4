@@ -101,7 +101,7 @@ export default function ContactPage() {
             required: true,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489814.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489814.jpg?_wi=2"
           imageAlt="אווירה בבר"
           mediaAnimation="blur-reveal"
           mediaPosition="right"
@@ -111,7 +111,7 @@ export default function ContactPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg?_wi=5"
           imageAlt="חזית רינגלבלום 13"
           logoText="רינגלבלום 13"
           copyrightText="© 2025 רינגלבלום 13 בר | כל הזכויות שמורות"
