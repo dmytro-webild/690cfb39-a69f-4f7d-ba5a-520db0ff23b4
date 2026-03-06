@@ -62,7 +62,7 @@ export default function GalleryPage() {
               text: "צפה בתפריט",              href: "/menu"},
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/nightlife-people-having-fun-bars-clubs_23-2149088580.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/nightlife-people-having-fun-bars-clubs_23-2149088580.jpg?_wi=2"
           imageAlt="אווירה בבר רינגלבלום 13"
           mediaAnimation="blur-reveal"
           imagePosition="right"
@@ -80,17 +80,17 @@ export default function GalleryPage() {
           useInvertedBackground={false}
           products={[
             {
-              id: "1",              name: "המבורגר אומנותי",              price: "₪45",              variant: "תמונה מקצועית",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg",              imageAlt: "המבורגר עסיסי"},
+              id: "1",              name: "המבורגר אומנותי",              price: "₪45",              variant: "תמונה מקצועית",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-veggie-burger-with-black-buns-cutting-board_23-2148784540.jpg?_wi=2",              imageAlt: "המבורגר עסיסי"},
             {
-              id: "2",              name: "עראיס מיוחד",              price: "₪38",              variant: "תצלום אווירה",              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg",              imageAlt: "עראיס מיוחל"},
+              id: "2",              name: "עראיס מיוחד",              price: "₪38",              variant: "תצלום אווירה",              imageSrc: "http://img.b2bpic.net/free-photo/creative-composition-tasty-food_23-2148949081.jpg?_wi=2",              imageAlt: "עראיס מיוחל"},
             {
-              id: "3",              name: "קרפצ'יו עדין",              price: "₪52",              variant: "פרטים עדקים",              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg",              imageAlt: "קרפצ'יו בשר"},
+              id: "3",              name: "קרפצ'יו עדין",              price: "₪52",              variant: "פרטים עדקים",              imageSrc: "http://img.b2bpic.net/free-photo/red-cabbage-dish-wooden-plate_23-2148224118.jpg?_wi=2",              imageAlt: "קרפצ'יו בשר"},
             {
-              id: "4",              name: "עוף זהוב",              price: "₪42",              variant: "זוהר משלם",              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg",              imageAlt: "עוף קריספי"},
+              id: "4",              name: "עוף זהוב",              price: "₪42",              variant: "זוהר משלם",              imageSrc: "http://img.b2bpic.net/free-photo/crispy-chicken-drumsticks-grilled-kfc-style-with-crackers_114579-765.jpg?_wi=2",              imageAlt: "עוף קריספי"},
             {
-              id: "5",              name: "שווארמה ירוקה",              price: "₪28",              variant: "ירקות טאטוביים",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg",              imageAlt: "שווארמה טבעונית"},
+              id: "5",              name: "שווארמה ירוקה",              price: "₪28",              variant: "ירקות טאטוביים",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-tasty-wraps_1147-47.jpg?_wi=2",              imageAlt: "שווארמה טבעונית"},
             {
-              id: "6",              name: "חמוצים מעוצבים",              price: "₪18",              variant: "סידור קלאסי",              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg",              imageAlt: "חמוצי הבית"},
+              id: "6",              name: "חמוצים מעוצבים",              price: "₪18",              variant: "סידור קלאסי",              imageSrc: "http://img.b2bpic.net/free-photo/jar-pickled-red-onions-white-background-concept-fermented-vegetarian-food_127032-3376.jpg?_wi=2",              imageAlt: "חמוצי הבית"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -115,7 +115,7 @@ export default function GalleryPage() {
             required: true,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/close-up-friends-clinking-glasses_23-2149119639.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/close-up-friends-clinking-glasses_23-2149119639.jpg?_wi=2"
           imageAlt="אווירה קהילתית"
           mediaAnimation="blur-reveal"
           mediaPosition="right"
@@ -125,7 +125,7 @@ export default function GalleryPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/exterior-modern-buildings_1127-3169.jpg?_wi=3"
           imageAlt="חזית רינגלבלום 13"
           logoText="רינגלבלום 13"
           copyrightText="© 2025 רינגלבלום 13 בר | כל הזכויות שמורות"
